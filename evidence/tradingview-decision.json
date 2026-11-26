@@ -1,0 +1,51 @@
+{
+  "event_id": "evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0",
+  "source_head_sha": "eea6717d2a05f6ab4c8396eccee3cf1f4a61f41a",
+  "pr_number": 4,
+  "simulated": true,
+  "decision": "WAIT",
+  "reason": "SIMULATION_ONLY",
+  "checked_at": "2026-11-26T22:59:06Z",
+  "signal_timestamp": "2026-11-26T22:56:10.000Z",
+  "receipt_timestamp": "2026-11-26T22:56:10.376Z",
+  "pr_timestamp": "2026-11-26T22:56:14Z",
+  "market_data": {
+    "status": "UNAVAILABLE",
+    "quote_timestamp": null,
+    "daily_cutoff": null,
+    "five_minute_cutoff": null,
+    "attempts": [
+      "IBKR BTCUSD mapping returned CBOE BTCUSD1 IND only; not substituted",
+      "Massive X:BTCUSD 5m custom bars NOT_ENTITLED"
+    ],
+    "limitations": [
+      "Exchange unspecified",
+      "TEST strategy and UNKNOWN timeframe unsupported",
+      "No verified TradingView OHLCV"
+    ]
+  },
+  "levels": {
+    "entry": null,
+    "stop": null,
+    "tp1": null,
+    "rr": null
+  },
+  "checks": {
+    "identity": "PASS",
+    "simulation": "PASS",
+    "timing": "PASS at checked_at",
+    "retest": "UNKNOWN",
+    "trend": "UNKNOWN",
+    "ema": "UNKNOWN",
+    "trigger": "UNKNOWN"
+  },
+  "evidence": [
+    "Verified immutable schema v2 signal and recomputed canonical ID"
+  ],
+  "counterevidence": [
+    "No market approval possible from synthetic price"
+  ],
+  "waiting_conditions": "New event; supported strategy/timeframe/venue and independent data",
+  "invalidation": "Malformed identity or broken structure",
+  "proposed_slack_text": "SIMULATED TEST — NOT A LIVE TRADE\nBTCUSD | LONG | WAIT — SIMULATION_ONLY\nV5.5；execution_allowed=false\nEvent: evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0\nPR: https://github.com/cpnn443-droid/bot-history/pull/4\n身份校验 PASS：唯一v2信号、SHA256/文件/路径/分支/marker一致；模拟标记test=true、TEST策略，timeframe=UNKNOWN。\n\nRetest Gate UNKNOWN；趋势/EMA/恢复/PDH-PDL/市场/板块 UNKNOWN（策略不适用，非股票RTH判断）。BTC/USD为24/7加密币对，但未指定交易所，无法确认实际可执行instrument。不能把美国股票PDH/PDL±0.01规则套用到BTC。\n原始60399.94为synthetic。独立现价/漂移、Entry/Stop/TP1/RR=N/A；无验证行情，不构造交易计划。\n\n数据尝试：IBKR search_contracts只找到CBOE BTCUSD1指数conid509872400，非目标现货，未冒用指数报价。Massive X:BTCUSD 5分钟Custom Bars返回 NOT_ENTITLED（当前计划不含该数据）；无可验证TradingView OHLCV。quote时间/status/age、daily/5m cutoff均N/A。DATA UNAVAILABLE；SPY/QQQ/板块不作为此不支持的crypto策略审批依据。\n\n信号 2026-11-26T22:56:10.000Z；receipt 2026-11-26T22:56:10.376Z；PR 2026-11-26T22:56:14Z；decision 2026-11-26T22:59:06Z；send在投递记录中（UTC）。来源声明receipt延迟0.376s；signal→decision176s；PR→decision172s。时效PASS但不等于行情新鲜。\n重验：需明确交易所、支持的crypto策略/周期、独立带时间行情、结构回踩/恢复及新事件。模拟永不APPROVE；坏结构/身份异常则无效。模拟分类置信高，交易证据不足。\nResearch alert only. No order executed."
+}

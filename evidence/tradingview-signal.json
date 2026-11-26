@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.0.0",
+  "event_id": "evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0",
+  "source_event_id": "E2E-TEST-003",
+  "ticker": "BTCUSD",
+  "direction": "LONG",
+  "price": 60399.94,
+  "timestamp": "2026-11-26T22:56:10.000Z",
+  "strategy": "TEST",
+  "timeframe": "UNKNOWN",
+  "test": true,
+  "mode": "simulation",
+  "execution_allowed": false,
+  "received_at": "2026-11-26T22:56:10.376Z",
+  "signal_age_seconds_at_receipt": 0.376,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BTCUSD/2026-11-26/225610.000Z_evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0.json"
+}
