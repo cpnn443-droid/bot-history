@@ -1,0 +1,5 @@
+TEST ONLY
+Ticker: NVDA
+Direction: LONG
+Price: 182.15
+No trading signal or order.
