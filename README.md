@@ -42,10 +42,16 @@ APPROVE is a research judgment, WAIT means incomplete/unconfirmed evidence, and 
 
 These are hosted agent instructions, not a deterministic market-analysis engine in the Worker. Provider access and the hosted agent's tool availability must be verified in actual runs. Never claim live trade approval readiness from a simulated holiday test.
 
+## Slack delivery
+
+Each eligible real signal creates one concise parent: linked ticker/name, direction, APPROVE/WAIT/REJECT, verified RR (or N/A), and a one-sentence entry/wait/reject reason. The complete rationale, price levels, counterevidence, market/sector context and data freshness go in a reply under that exact parent, with thread_ts from its acknowledged message and reply_broadcast=false. Detailed replies are not also posted as new channel messages. Technical identifiers and transport logs stay in the GitHub audit.
+
+Persist exact parent/detail texts before delivery and save their separate timestamps and acknowledgement states. A partial delivery must never resend a confirmed parent; explicit recovery checks the thread and completes only a missing reply. New parents are found by their exact linked PR URL; legacy messages may also be found by canonical event ID. Simulated/connectivity tests are recorded silently by default with delivery status SUPPRESSED_SIMULATION; Slack delivery requires an explicit request for that test or bounded test window. Tests remain WAIT and can never be live APPROVE. All three decisions remain enabled for real signals.
+
 ## Tests and recovery
 
 Run `node tests/bridge.test.mjs` with a current Node runtime. Tests use an isolated mocked GitHub API and do not contact GitHub or broker services. Coverage includes credentials, byte limit, invalid fields, timezone/ticker normalization, deterministic IDs, price conflicts, concurrent duplicates, failed PR creation/recovery, uncertain replies, simulation and credential exclusion.
 
 Integration evidence belongs in evidence/. The successful full integration test was a user-triggered TradingView simulated alert (PR #4), verified through the deployed Worker, GitHub audit files and actual Slack delivery. A separate GitHub-injected equity test (PR #3) exercised independent market analysis. A temporary preview-only scheduled diagnostic did not invoke its handler; it was removed without deployment. No cron schedule was created.
 
-To recover an interrupted verifier: inspect the exact source PR/claim/decision/delivery and Slack by event ID, establish that no execution is still active, reconcile any actual Slack acknowledgement, then explicitly resume the same claimed event using its stored decision. Never clear claims or blindly resend. Never reclassify a test as live.
+To recover an interrupted verifier: inspect the exact source PR/claim/decision/delivery and Slack by exact PR URL (or event ID for legacy messages), including the parent and replies, establish that no execution is still active, reconcile any actual Slack acknowledgement, then explicitly resume the same claimed event using its stored decision. Never clear claims or blindly resend. Never reclassify a test as live.
