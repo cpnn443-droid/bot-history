@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.0.0",
+  "event_id": "evt-05cab97364222baf9e1d763cfa2af7d1600bf7c51f3a15bb83bd759ca7e82c97",
+  "source_event_id": "E2E-GITHUB-V2-20261126",
+  "ticker": "NASDAQ:NVDA",
+  "direction": "LONG",
+  "price": 180,
+  "timestamp": "2026-11-26T22:54:58.311Z",
+  "strategy": "SWING_RETEST",
+  "timeframe": "5",
+  "test": true,
+  "mode": "simulation",
+  "execution_allowed": false,
+  "received_at": "2026-11-26T22:54:58.311Z",
+  "signal_age_seconds_at_receipt": 0,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/NASDAQ~NVDA/2026-11-26/225458.311Z_evt-05cab97364222baf9e1d763cfa2af7d1600bf7c51f3a15bb83bd759ca7e82c97.json"
+}
