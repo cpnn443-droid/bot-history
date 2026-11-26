@@ -1,0 +1,10 @@
+{
+  "event_id": "E2E-TEST-003",
+  "ticker": "BTCUSD",
+  "direction": "LONG",
+  "price": 60491.83,
+  "timestamp": "2026-11-26T22:33:34Z",
+  "strategy": "TEST",
+  "test": true,
+  "received_at": "2026-11-26T22:33:34.539Z"
+}
