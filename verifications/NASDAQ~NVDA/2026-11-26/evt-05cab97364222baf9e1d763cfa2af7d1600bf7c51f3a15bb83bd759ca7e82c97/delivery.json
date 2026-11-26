@@ -1,0 +1,10 @@
+{
+  "event_id": "evt-05cab97364222baf9e1d763cfa2af7d1600bf7c51f3a15bb83bd759ca7e82c97",
+  "status": "DELIVERED",
+  "message_id": "1795733903.571429",
+  "message_link": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795733903571429",
+  "acknowledged_at": "2026-11-26T22:58:30.235Z",
+  "send_requested_at": "2026-11-26T22:58:11Z",
+  "signal_to_send_seconds": 192.689,
+  "pr_to_send_seconds": 145
+}
