@@ -1,0 +1,96 @@
+{
+  "event_id": "evt-05cab97364222baf9e1d763cfa2af7d1600bf7c51f3a15bb83bd759ca7e82c97",
+  "source_head_sha": "561603f1587034d1d8b490a8e9435d3e6a0fa4b5",
+  "pr_number": 3,
+  "simulated": true,
+  "decision": "WAIT",
+  "reason": "SIMULATION_ONLY",
+  "checked_at": "2026-11-26T22:57:44Z",
+  "signal_timestamp": "2026-11-26T22:54:58.311Z",
+  "receipt_timestamp": "2026-11-26T22:54:58.311Z",
+  "pr_timestamp": "2026-11-26T22:55:46Z",
+  "market_data": {
+    "source": "IBKR history and snapshot; Massive daily",
+    "daily_cutoff": "2026-11-25",
+    "five_minute_last_start": "2026-11-25T20:55:00Z",
+    "quote_timestamp": null,
+    "quote_age": null,
+    "status": "PARTIAL",
+    "session": "MARKET_CLOSED Thanksgiving",
+    "snapshot_last": 155.38,
+    "snapshot_is_close": true,
+    "bid_ask": null,
+    "historical_close": 149.3,
+    "limitations": [
+      "No timestamped executable quote",
+      "snapshot differs from latest history",
+      "benchmark intraday not verified",
+      "corporate actions unresolved"
+    ]
+  },
+  "levels": {
+    "entry": null,
+    "stop": null,
+    "tp1": null,
+    "rr": null
+  },
+  "metrics": {
+    "ema": [
+      [
+        8,
+        154.09
+      ],
+      [
+        21,
+        170.817
+      ],
+      [
+        50,
+        191.403
+      ],
+      [
+        100,
+        200.708
+      ],
+      [
+        200,
+        199.491
+      ]
+    ],
+    "returns": {
+      "NVDA": {
+        "5": -1.1,
+        "10": -14.06,
+        "20": -30.68
+      },
+      "SPY": {
+        "5": -1.85,
+        "10": -5.67,
+        "20": -7.2
+      },
+      "QQQ": {
+        "5": -3.88,
+        "10": -8.18,
+        "20": -12.63
+      },
+      "SMH": {
+        "5": -8.07,
+        "10": -16.67,
+        "20": -25.58
+      }
+    }
+  },
+  "checks": {
+    "identity": "PASS",
+    "retest": "UNKNOWN",
+    "trend": "DETERIORATION/CHOP",
+    "long_ema": "FAIL",
+    "trigger": "UNKNOWN",
+    "market": "WAIT",
+    "timing": "PASS at checked_at"
+  },
+  "counterevidence": "Nov25 low above Nov20 low; insufficient healthy retest",
+  "waiting_conditions": "New live event and full open-session evidence required",
+  "invalidation": "Broken structure or inconsistent evidence",
+  "proposed_slack_text": "SIMULATED TEST — NOT A LIVE TRADE\nNASDAQ:NVDA | LONG | WAIT — SIMULATION_ONLY\nV5.5；execution_allowed=false\nEvent: evt-05cab97364222baf9e1d763cfa2af7d1600bf7c51f3a15bb83bd759ca7e82c97\nPR: https://github.com/cpnn443-droid/bot-history/pull/3\n\n身份校验 PASS：v2 文件/哈希/路径/分支一致；已原子领取。\nRetest Gate: UNKNOWN；趋势 DETERIORATION/CHOP，非已验证健康回踩。11/23 高171.50，11/24 高159.92，11/25 高150.37连续降低；11/20低124.50后反弹，11/25低141.17虽高于该低点，但不足以确认健康Swing retest。\n历史11/25收149.30；EMA50/100/200=191.40/200.71/199.49，多头EMA门 FAIL；PDH确认 UNKNOWN，今日无RTH。\n市场/板块 WAIT：11/26感恩节休市，11/27 13:00 ET早收。5/10/20日收益：NVDA -1.10/-14.06/-30.68%；SPY -1.85/-5.67/-7.20%；QQQ -3.88/-8.18/-12.63%；SMH -8.07/-16.67/-25.58%。10/20日明显弱于大盘。\n\n原始180为synthetic，不能作Entry。可执行现价/漂移 N/A；IBKR last155.38标is_close、REALTIME，但无报价时间且bid/ask为空，与11/25历史149.30不同，不能验证当前价格。Entry/Stop/TP1/RR全部N/A，无今日极值/触发/目标核验。\n来源：IBKR NASDAQ STK conid4815747；日线501根截至11/25，5m390根截至11/25 20:55Z（收21:00Z）；Massive日线同日收149.30，基准同步11/25。报价年龄UNKNOWN；调整/公司行动及基准5m未充分核验，数据PARTIAL。日历 https://www.nasdaq.com/holidayandtradinghours\n\n信号/receipt 22:54:58.311Z；PR22:55:46Z；decision22:57:44Z（均2026-11-26 UTC）。receipt延迟0s（来源声明）；signal→decision165.689s；PR→decision118s；send时间见回复线程/投递记录。\n重验条件：真实非测试新事件、开放RTH、健康Swing回踩与恢复、新完成5m确认、有效实时bid/ask、EMA门/当日止损/结构TP1全验证。破坏结构则失效。模拟判定置信高，实时入场证据不足。\nResearch alert only. No order executed."
+}
