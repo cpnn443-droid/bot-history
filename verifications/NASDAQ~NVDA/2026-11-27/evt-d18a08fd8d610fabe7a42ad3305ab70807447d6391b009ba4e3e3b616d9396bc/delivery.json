@@ -1,0 +1,13 @@
+{
+  "event_id": "evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc",
+  "pr_number": 24,
+  "status": "SUPPRESSED_SIMULATION",
+  "reason": "No explicit Slack delivery authorization for this particular test or bounded window.",
+  "recorded_at": "2026-11-27T14:58:44.789Z",
+  "send_attempts": 0,
+  "parent_status": "NOT_SENT",
+  "details_status": "NOT_SENT",
+  "parent_link": null,
+  "detail_link": null,
+  "decision_commit": "d9e4d4b5687c8bb02a1c7d5fc0dc8031adbc4fee"
+}
