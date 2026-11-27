@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.0.0",
+  "event_id": "evt-35a521dc4e04f8da8c4be9d86cf52514a31dd3dbcd3446ba0153f2532f6c7c01",
+  "source_event_id": null,
+  "ticker": "BATS:BBY",
+  "direction": "LONG",
+  "price": 104.15,
+  "timestamp": "2026-11-27T14:40:00.000Z",
+  "strategy": "V5.5",
+  "timeframe": "5",
+  "test": false,
+  "mode": "live",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T14:40:06.663Z",
+  "signal_age_seconds_at_receipt": 6.663,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BATS~BBY/2026-11-27/144000.000Z_evt-35a521dc4e04f8da8c4be9d86cf52514a31dd3dbcd3446ba0153f2532f6c7c01.json"
+}
