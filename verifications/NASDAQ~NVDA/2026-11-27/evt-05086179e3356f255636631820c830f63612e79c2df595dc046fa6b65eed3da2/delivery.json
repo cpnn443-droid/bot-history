@@ -1,0 +1,11 @@
+{
+  "event_id": "evt-05086179e3356f255636631820c830f63612e79c2df595dc046fa6b65eed3da2",
+  "event_url": "https://github.com/cpnn443-droid/bot-history/blob/02f53e9a487ff94aac937f411c7edb376689d718/signals/NASDAQ~NVDA/2026-11-27/151855.045Z_evt-05086179e3356f255636631820c830f63612e79c2df595dc046fa6b65eed3da2.json",
+  "status": "SUPPRESSED_SIMULATION",
+  "reason": "No current explicit authorization to deliver this exact simulation",
+  "recorded_at": "2026-11-27T15:21:44.138Z",
+  "send_attempts": 0,
+  "parent_status": "NOT_SENT",
+  "details_status": "NOT_SENT",
+  "decision_commit": "ef9f9ecc7bc4b7aa61b6b7cb295efc81840bd448"
+}
