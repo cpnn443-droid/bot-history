@@ -1,0 +1,16 @@
+{
+  "event_id": "evt-f5e27413340dc717510ba4211f1500ba9b736157eb7a361f5efdf30bf854c270",
+  "pr_number": 50,
+  "status": "BLOCKED_APPROVAL_REVIEW",
+  "failing_step": "Slack parent send",
+  "parent_status": "NOT_SENT",
+  "details_status": "NOT_SENT",
+  "parent_link": null,
+  "detail_link": null,
+  "recorded_at": "2026-11-27T20:14:36.749Z",
+  "error": "Automatic approval review failed: You’ve hit your usage limit.",
+  "reason": "Action was not executed because automatic approval review could not be completed. Review failure, not an unsafe-action determination.",
+  "send_acknowledged": false,
+  "retries": 0,
+  "decision_preserved": true
+}
