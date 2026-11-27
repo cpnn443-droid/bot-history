@@ -1,0 +1,7 @@
+{
+  "event_id": "evt-abccc08892c1712dd59d8c1e07251b6015401de6e54453a6346599f4e4221d39",
+  "pr_number": 12,
+  "triggering_head_sha": "93d38642f1ebd17f62324ac0587ce943c75f3f18",
+  "claimed_at": "2026-11-27T14:47:04.721Z",
+  "correlation_id": "batch-opened-20261127-pr12-99f4e4221d39"
+}
