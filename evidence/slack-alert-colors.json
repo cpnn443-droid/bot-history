@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-11-26T23:20:28.162Z",
+  "automation_id": "Automation_c05c20dbe4a881919c6ecc3e8e6bd58d",
+  "active_saved_prompt_sha256": "1f36854d231e84c733828e75cffbb499a69f24820af8fe4c27f0084f60a4ca23",
+  "saved_prompt_exact_match_verified": true,
+  "change": "Parent presentation only; rest of prompt unchanged",
+  "direction_labels": {
+    "LONG": "🟩 📈 LONG｜做多",
+    "SHORT": "🟥 📉 SHORT｜做空"
+  },
+  "decision_labels": {
+    "APPROVE": "🟢 APPROVE｜可考虑",
+    "WAIT": "🟡 WAIT｜等待",
+    "REJECT": "🔴 REJECT｜不进"
+  },
+  "parent_fields": [
+    "bold linked ticker and true direction",
+    "separate color-labeled decision",
+    "⚖️ verified RR or N/A",
+    "💡 one concrete reason"
+  ],
+  "direction_and_decision_are_independent": true,
+  "existing_examples": [
+    {
+      "ticker": "NVDA",
+      "parent_id": "1795733903.571429",
+      "long_direction_visible": true,
+      "wait_status_visible": true,
+      "rr_and_reason_visible": true,
+      "existing_detail_reply_preserved": true,
+      "exactly_one_reply": true
+    },
+    {
+      "ticker": "BTCUSD",
+      "parent_id": "1795733974.455189",
+      "long_direction_visible": true,
+      "wait_status_visible": true,
+      "rr_and_reason_visible": true,
+      "existing_detail_reply_preserved": true,
+      "exactly_one_reply": true
+    }
+  ],
+  "new_slack_messages_sent": false,
+  "simulated_examples_remain_WAIT": true,
+  "short_template_configured_but_no_short_event_tested": true,
+  "detailed_replies_and_test_suppression_unchanged": true,
+  "no_real_trades": true
+}

@@ -1,0 +1,52 @@
+{
+  "recorded_at": "2026-11-26T23:15:10.508Z",
+  "automation_id": "Automation_c05c20dbe4a881919c6ecc3e8e6bd58d",
+  "active_saved_prompt_sha256": "2f3ab9e5092336be79e33b02bfdfb895740bed97c7eff8df45029ccbd1459eed",
+  "active_saved_prompt_characters": 17575,
+  "active_saved_prompt_utf8_bytes": 17667,
+  "saved_prompt_exact_match_verified": true,
+  "research_strategy_data_rules_unchanged": true,
+  "notification_layout": {
+    "parent": [
+      "linked ticker/name and direction",
+      "APPROVE / WAIT / REJECT",
+      "verified RR or N/A",
+      "one sentence entry/wait/reject reason"
+    ],
+    "detailed_reply": "Full dated rationale, levels, checks, counterevidence, market/sector context, data freshness and invalidation",
+    "reply_broadcast": false,
+    "default_test_delivery": "SUPPRESSED_SIMULATION unless explicitly requested",
+    "deduplication": "Atomic event claim; reconcile parent by PR URL and inspect actual replies before retrying; separate parent/detail receipts"
+  },
+  "existing_simulated_examples": [
+    {
+      "key": "nvda",
+      "parent": "1795733903.571429",
+      "reply": "1795734807.451049",
+      "parentStillPresent": true,
+      "replyFoundInCorrectThread": true,
+      "hasFullReasons": true,
+      "detailNotBroadcast": true,
+      "parentLink": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795733903571429"
+    },
+    {
+      "key": "btc",
+      "parent": "1795733974.455189",
+      "reply": "1795734814.724639",
+      "parentStillPresent": true,
+      "replyFoundInCorrectThread": true,
+      "hasFullReasons": true,
+      "detailNotBroadcast": true,
+      "parentLink": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795733974455189"
+    }
+  ],
+  "validation": {
+    "existing_parents_edited": true,
+    "one_detail_reply_attached_per_parent": true,
+    "details_absent_from_channel_timeline": true,
+    "no_new_top_level_slack_test_message": true,
+    "original_locked_decisions_preserved": true,
+    "next_automatic_event_not_triggered_for_this_layout_change": true
+  },
+  "no_real_trades": true
+}

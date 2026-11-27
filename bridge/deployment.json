@@ -1,0 +1,62 @@
+{
+  "worker": "tv-github-bridge",
+  "version": "2.1.0",
+  "account_id": "0c264bdf2810bef16dbad7cccec6849f",
+  "compatibility_date": "2026-11-26",
+  "bindings": [
+    {
+      "name": "GITHUB_TOKEN",
+      "type": "inherit"
+    },
+    {
+      "name": "WEBHOOK_SECRET",
+      "type": "inherit"
+    },
+    {
+      "name": "SIGNAL_QUEUE",
+      "type": "queue",
+      "queue_name": "tv-github-signals"
+    },
+    {
+      "name": "FAILED_SIGNALS",
+      "type": "queue",
+      "queue_name": "tv-github-signals-dlq"
+    }
+  ],
+  "queue": {
+    "queue_name": "tv-github-signals",
+    "queue_id": "8e1cecc37bcb41589d05a758c4c2c6f8",
+    "consumer": {
+      "type": "worker",
+      "script_name": "tv-github-bridge",
+      "dead_letter_queue": "tv-github-signals-dlq",
+      "settings": {
+        "batch_size": 1,
+        "max_wait_time_ms": 0,
+        "max_concurrency": 3,
+        "max_retries": 10,
+        "retry_delay": 15
+      }
+    }
+  },
+  "dead_letter_queue": {
+    "queue_name": "tv-github-signals-dlq",
+    "queue_id": "69edc7a557cd4cafb1fe531bf7dfb4b2",
+    "consumer": null
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "redact_query_string": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": true,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  }
+}

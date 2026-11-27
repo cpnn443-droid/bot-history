@@ -1,0 +1,83 @@
+{
+  "completed_at": "2026-11-26T23:02:22.344Z",
+  "worker": {
+    "name": "tv-github-bridge",
+    "url": "https://tv-github-bridge.cpnn443.workers.dev/",
+    "version": "2.0.0",
+    "cloudflare_deployment": "aa1b68f0",
+    "source_sha256": "ea6cb78652800ebd5e5c7cecfa59d5666d8c32f7a9c59f91e7e5ab9b87c27496",
+    "health_observed": {
+      "status": "READY",
+      "version": "2.0.0",
+      "execution_allowed": false
+    },
+    "secrets": "Existing bindings preserved; no credentials read or copied"
+  },
+  "automation": {
+    "id": "Automation_c05c20dbe4a881919c6ecc3e8e6bd58d",
+    "previous_name": "GitHub Trigger Test",
+    "name": "AI Entry Verification Agent",
+    "enabled": true,
+    "trigger": "Existing GitHub pull request event; opened only in prompt",
+    "saved_prompt_verified_in_ui": true,
+    "daily_research": "AI Market Intelligence Agent V5.5, weekdays 17:00 America/Los_Angeles; inspected only, unchanged"
+  },
+  "end_to_end": {
+    "origin": "User-triggered TradingView alert; user replied 'i add'",
+    "pr_url": "https://github.com/cpnn443-droid/bot-history/pull/4",
+    "event_id": "evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0",
+    "signal_path": "signals/BTCUSD/2026-11-26/225610.000Z_evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0.json",
+    "source_event_id": "E2E-TEST-003",
+    "signal_at": "2026-11-26T22:56:10.000Z",
+    "received_at": "2026-11-26T22:56:10.376Z",
+    "pr_created_at": "2026-11-26T22:56:14Z",
+    "decision_at": "2026-11-26T22:59:06Z",
+    "slack_message_at": "2026-11-26T22:59:34.455Z",
+    "slack_url": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795733974455189",
+    "delivery_acknowledged_at": "2026-11-26T22:59:40.902Z",
+    "decision": "WAIT",
+    "reason": "SIMULATION_ONLY",
+    "simulated": true,
+    "execution_allowed": false,
+    "signal_to_receipt_seconds": 0.376,
+    "receipt_to_pr_seconds": 3.624,
+    "signal_to_slack_seconds": 204.45518896484376,
+    "decision_record": "https://github.com/cpnn443-droid/bot-history/blob/alerts/evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0/verifications/BTCUSD/2026-11-26/evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0/decision.json",
+    "delivery_record": "https://github.com/cpnn443-droid/bot-history/blob/alerts/evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0/verifications/BTCUSD/2026-11-26/evt-5d28ad547730acbf49ae40b092f563298fa292ac612b379fff790020135327e0/delivery.json"
+  },
+  "equity_verification_test": {
+    "origin": "Authorized GitHub connector injection; not a webhook test",
+    "pr_url": "https://github.com/cpnn443-droid/bot-history/pull/3",
+    "event_id": "evt-05cab97364222baf9e1d763cfa2af7d1600bf7c51f3a15bb83bd759ca7e82c97",
+    "slack_url": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795733903571429",
+    "decision": "WAIT — SIMULATION_ONLY",
+    "observed_evidence": "Agent retrieved IBKR daily/5m bars and benchmarks plus Massive cross-check. It disclosed closed US session, unknown executable quote age, missing bid/ask, source conflict, and incomplete adjustments; it withheld levels rather than presenting synthetic price as entry."
+  },
+  "tests": {
+    "local_suites_passed": 17,
+    "coverage": [
+      "authentication",
+      "payload validation and byte limits",
+      "dynamic ticker/UTC path",
+      "stable identity despite client ID changes",
+      "same-event price conflict",
+      "different semantic events",
+      "concurrent duplicate webhooks",
+      "failed PR creation and recovery",
+      "uncertain GitHub response reconciliation",
+      "simulation override",
+      "credential exclusion"
+    ],
+    "production_duplicate_replay_tested": false
+  },
+  "limitations": [
+    "Simulation-only tests; no live APPROVE and no real trade",
+    "BTCUSD test has TEST strategy, UNKNOWN timeframe, unspecified venue; unsupported by stock Swing Retest rules",
+    "BTC market data unavailable; Massive returned NOT_ENTITLED; missing data produced WAIT",
+    "Fresh executable equity quotes were not verified during the holiday test",
+    "No durable queue/automatic redelivery configured; retryable Worker failures require identical resubmission; a crashed verification claim needs explicit recovery",
+    "Cross-service exactly-once delivery is not transactional",
+    "Temporary preview scheduled-runner attempt did not invoke its handler and created no test PR; diagnostic source was removed without deploying it"
+  ],
+  "no_real_trades": true
+}

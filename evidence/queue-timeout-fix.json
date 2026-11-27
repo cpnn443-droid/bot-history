@@ -1,0 +1,158 @@
+{
+  "checked_at": "2026-11-27T14:59:18.857Z",
+  "worker_version": "2.1.0",
+  "worker_version_id": "3820b67e-0fac-47a2-8809-fbdc1f2ae806",
+  "root_cause": {
+    "old_request_wall_time_ms": 5444,
+    "tradingview_timeout_ms": 3000,
+    "old_jpm_pr": 23,
+    "other_confirmed_prs": [
+      20,
+      22
+    ],
+    "live_alerts_replayed": false
+  },
+  "simulation": {
+    "event_id": "evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc",
+    "test": true,
+    "direction": "SHORT",
+    "execution_allowed": false,
+    "http_posts": 2,
+    "responses": [
+      {
+        "status": 202,
+        "elapsed_seconds": 0.283534
+      },
+      {
+        "status": 202,
+        "elapsed_seconds": 0.326655
+      }
+    ],
+    "matching_pr_count": 1,
+    "pr_number": 24,
+    "pr_created_at": "2026-11-27T14:56:17Z",
+    "ai_audit_status": "COMPLETED",
+    "slack_policy": "SUPPRESSED_SIMULATION",
+    "decision": "WAIT",
+    "reason": "SIMULATION_ONLY",
+    "checked_at": "2026-11-27T14:58:37.227Z",
+    "decision_url": "https://github.com/cpnn443-droid/bot-history/blob/alerts/evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc/verifications/NASDAQ~NVDA/2026-11-27/evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc/decision.json",
+    "delivery_url": "https://github.com/cpnn443-droid/bot-history/blob/alerts/evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc/verifications/NASDAQ~NVDA/2026-11-27/evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc/delivery.json",
+    "delivery_status": "SUPPRESSED_SIMULATION",
+    "slack_send_attempts": 0,
+    "slack_parent_status": "NOT_SENT",
+    "slack_detail_status": "NOT_SENT"
+  },
+  "tests": [
+    {
+      "name": "Unauthorized requests create no records",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing configured credentials fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed and null JSON fail closed",
+      "status": "PASS"
+    },
+    {
+      "name": "Payload byte limit includes non-ASCII bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject invalid fields, traversal, naive dates and ambiguous test flag",
+      "status": "PASS"
+    },
+    {
+      "name": "Creates UTC ticker/date/time file and permanent deterministic ID",
+      "status": "PASS"
+    },
+    {
+      "name": "Retransmission and client-ID change reuse original PR",
+      "status": "PASS"
+    },
+    {
+      "name": "Equivalent timezone/ticker normalization is idempotent",
+      "status": "PASS"
+    },
+    {
+      "name": "Conflicting price is quarantined without changing the original PR",
+      "status": "PASS"
+    },
+    {
+      "name": "Different tickers, directions and signal times create distinct events",
+      "status": "PASS"
+    },
+    {
+      "name": "Test strategy and test source IDs cannot become live",
+      "status": "PASS"
+    },
+    {
+      "name": "Secrets and unknown fields never enter logs or commits",
+      "status": "PASS"
+    },
+    {
+      "name": "GitHub outage retries the durable message and recovers without a webhook replay",
+      "status": "PASS"
+    },
+    {
+      "name": "Uncertain PR create response is reconciled without another PR",
+      "status": "PASS"
+    },
+    {
+      "name": "Concurrent identical webhooks reserve one branch and create one PR",
+      "status": "PASS"
+    },
+    {
+      "name": "Health and unsupported methods never use GitHub",
+      "status": "PASS"
+    },
+    {
+      "name": "Old and future alerts are auditable with explicit timing flags",
+      "status": "PASS"
+    },
+    {
+      "name": "Webhook acknowledges durable acceptance before any GitHub request",
+      "status": "PASS"
+    },
+    {
+      "name": "Queue write failure returns 503 and missing binding fails closed",
+      "status": "PASS"
+    },
+    {
+      "name": "Untrusted queue safety assertions cannot become a live signal",
+      "status": "PASS"
+    },
+    {
+      "name": "Quarantine failure retains the message for retry",
+      "status": "PASS"
+    },
+    {
+      "name": "No success response is released until the durable queue write resolves",
+      "status": "PASS"
+    }
+  ],
+  "source_sha256": "6c325f0bed6d2db820cb73af5f01e7ddafb8f8cae3c873c10144c34ca04f2237",
+  "daily_research_modified": false,
+  "existing_cloudflare_secret_values_retrieved_or_replaced": false,
+  "production_receiver_wall_time_ms": [
+    217,
+    230
+  ],
+  "production_queue_outcomes": [
+    "ok",
+    "ok"
+  ],
+  "production_queue_wall_time_ms": [
+    5636,
+    1034
+  ],
+  "queue_retention_seconds": 86400,
+  "dead_letter_queue_retention_seconds": 86400,
+  "references": {
+    "tradingview_timeout": "https://www.tradingview.com/support/solutions/43000776894-what-do-errors-mean-when-sending-webhooks/",
+    "durable_acceptance": "https://developers.cloudflare.com/queues/configuration/javascript-apis/",
+    "queue_retry": "https://developers.cloudflare.com/queues/configuration/batching-retries/"
+  }
+}
