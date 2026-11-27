@@ -1,0 +1,19 @@
+{
+  "event_id": "evt-e4e3ba044d7dd385b4409c5fee6f44fbb344c380a73e0877bc8acd624d863406",
+  "webhook_delivery_id": "c61631ae-ea6f-11f1-9575-4da2a64a3ead",
+  "pr_number": 8,
+  "source_head_sha": "3b2d9c8483e51691bef99176f2b2bb0346ecfbd8",
+  "decision_commit_sha": "b7494509af34d70f2b725d86b4c9834582c186fe",
+  "status": "SUPPRESSED_TASK_CONFIRMATION",
+  "reason": "Current batch explicitly requests ChatGPT task-run confirmation only; do not send additional messages, replies, or notifications in source apps.",
+  "recorded_at": "2026-11-27T14:53:37.069Z",
+  "parent_status": "NOT_SENT",
+  "details_status": "NOT_SENT",
+  "parent_message_id": null,
+  "parent_link": null,
+  "detail_message_id": null,
+  "detail_link": null,
+  "send_attempts": 0,
+  "decision": "REJECT",
+  "execution_allowed": false
+}
