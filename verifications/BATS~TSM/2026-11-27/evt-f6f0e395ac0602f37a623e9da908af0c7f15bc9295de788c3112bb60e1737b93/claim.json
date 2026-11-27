@@ -1,0 +1,7 @@
+{
+  "event_id": "evt-f6f0e395ac0602f37a623e9da908af0c7f15bc9295de788c3112bb60e1737b93",
+  "pr_number": 13,
+  "triggering_head_sha": "25895f97e2cce98b4df88f599d68a88a67e5621e",
+  "claimed_at": "2026-11-27T14:41:05.945Z",
+  "correlation_id": "github:70c10228-ea70-11f1-9a6a-3fdb6e45026d:pr13"
+}
