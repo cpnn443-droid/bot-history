@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.1.0",
+  "event_id": "evt-52adb68bf4043152621252f21aa4da4c06e0822bc54f696f3e03b4a0836d73a2",
+  "source_event_id": null,
+  "ticker": "BATS:NFLX",
+  "direction": "LONG",
+  "price": 60.49,
+  "timestamp": "2026-11-27T15:05:00.000Z",
+  "strategy": "V5.5",
+  "timeframe": "5",
+  "test": false,
+  "mode": "live",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T15:05:09.884Z",
+  "signal_age_seconds_at_receipt": 9.884,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BATS~NFLX/2026-11-27/150500.000Z_evt-52adb68bf4043152621252f21aa4da4c06e0822bc54f696f3e03b4a0836d73a2.json"
+}
