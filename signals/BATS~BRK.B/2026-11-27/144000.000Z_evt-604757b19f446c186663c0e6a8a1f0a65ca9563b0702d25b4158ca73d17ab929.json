@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.0.0",
+  "event_id": "evt-604757b19f446c186663c0e6a8a1f0a65ca9563b0702d25b4158ca73d17ab929",
+  "source_event_id": null,
+  "ticker": "BATS:BRK.B",
+  "direction": "LONG",
+  "price": 582.77,
+  "timestamp": "2026-11-27T14:40:00.000Z",
+  "strategy": "V5.5",
+  "timeframe": "5",
+  "test": false,
+  "mode": "live",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T14:40:18.349Z",
+  "signal_age_seconds_at_receipt": 18.349,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BATS~BRK.B/2026-11-27/144000.000Z_evt-604757b19f446c186663c0e6a8a1f0a65ca9563b0702d25b4158ca73d17ab929.json"
+}
