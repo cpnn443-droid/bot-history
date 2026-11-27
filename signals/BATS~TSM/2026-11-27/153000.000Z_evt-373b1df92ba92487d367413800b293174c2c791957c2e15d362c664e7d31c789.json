@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.1.0",
+  "event_id": "evt-373b1df92ba92487d367413800b293174c2c791957c2e15d362c664e7d31c789",
+  "source_event_id": null,
+  "ticker": "BATS:TSM",
+  "direction": "LONG",
+  "price": 348.35,
+  "timestamp": "2026-11-27T15:30:00.000Z",
+  "strategy": "V5.5",
+  "timeframe": "5",
+  "test": false,
+  "mode": "live",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T15:30:14.358Z",
+  "signal_age_seconds_at_receipt": 14.358,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BATS~TSM/2026-11-27/153000.000Z_evt-373b1df92ba92487d367413800b293174c2c791957c2e15d362c664e7d31c789.json"
+}
