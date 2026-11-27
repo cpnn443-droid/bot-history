@@ -1,0 +1,234 @@
+{
+  "schema_version": 2,
+  "event_id": "evt-8ff5047cd393259870d525f9bc284b5a004724945f321384e8b924b268f41372",
+  "repository": "cpnn443-droid/bot-history",
+  "pr_number": 6,
+  "pr_url": "https://github.com/cpnn443-droid/bot-history/pull/6",
+  "immutable_source_head_sha": "c3c27e5367751ff73824baf99b01d18ccfb550f4",
+  "delivery_id": "bfbc99e2-ea6f-11f1-9f92-319e509bca2e",
+  "simulated": false,
+  "decision": "REJECT",
+  "reason_codes": [
+    "INVALID_SHORT_EMA_DIRECTION",
+    "SHORT_ESTABLISHED_TREND_NOT_VERIFIED",
+    "RETEST_UNCONFIRMED",
+    "PROVIDER_TRIGGER_CONFLICT"
+  ],
+  "checked_at": "2026-11-27T14:39:31.132Z",
+  "signal_timestamp": "2026-11-27T14:35:00.000Z",
+  "receipt_timestamp": "2026-11-27T14:35:04.437Z",
+  "pr_timestamp": "2026-11-27T14:35:09Z",
+  "latency_seconds": {
+    "receipt": 4.437,
+    "signal_to_decision": 271.132,
+    "pr_to_decision": 262.132
+  },
+  "identity_validation": {
+    "canonical_id_match": true,
+    "signal_path_match": true,
+    "branch_match": true,
+    "marker_match": true,
+    "schema_version": 2,
+    "exactly_one_new_signal": true,
+    "positive_finite_price": true,
+    "execution_allowed": false
+  },
+  "instrument": {
+    "input": "BATS:PG",
+    "resolved": "NYSE:PG",
+    "contract_id": 11054,
+    "asset_class": "US_COMMON_STOCK",
+    "currency": "USD"
+  },
+  "market_data": {
+    "daily": {
+      "PG": {
+        "count": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          170.70423838607292,
+          167.32175165867235,
+          160.8811301800711,
+          155.6331638589418,
+          152.85490559916465
+        ],
+        "returns": {
+          "5": 1.7264666157730924,
+          "10": 3.316037454523779,
+          "20": 9.459117907241254,
+          "40": 19.238711453744493,
+          "60": 18.480268107516572
+        },
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 173.26,
+          "h": 174.56,
+          "l": 172.54,
+          "c": 173.23,
+          "v": 9893896.588912
+        },
+        "bad": 0
+      },
+      "QQQ": {
+        "count": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          645.4823581067549,
+          666.8434731677515,
+          690.383808920128,
+          697.3734777249641,
+          681.4929969379377
+        ],
+        "returns": {
+          "5": -3.8786371700201716,
+          "10": -8.176656334192767,
+          "20": -12.63488650928185,
+          "40": -14.30714951944524,
+          "60": -10.416313379684594
+        },
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 617.1,
+          "h": 634.89,
+          "l": 607.74,
+          "c": 633.93,
+          "v": 81996734.464435
+        },
+        "bad": 0
+      },
+      "SPY": {
+        "count": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          722.4537198220232,
+          737.3645940548362,
+          749.9633509074831,
+          750.2466434043705,
+          733.8227081488151
+        ],
+        "returns": {
+          "5": -1.8488085456039416,
+          "10": -5.673786867769559,
+          "20": -7.200476492600105,
+          "40": -6.022579756893897,
+          "60": -5.917719026490575
+        },
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 703.2,
+          "h": 718.43,
+          "l": 695.45,
+          "c": 716.7,
+          "v": 73112796.301531
+        },
+        "bad": 0
+      },
+      "XLP": {
+        "count": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          91.30913182941923,
+          90.35191019998233,
+          88.26028732712494,
+          86.61178606125237,
+          85.07863902097982
+        ],
+        "returns": {
+          "5": 1.2283395481465176,
+          "10": 0.9294696555494752,
+          "20": 6.287425149700598,
+          "40": 14.516129032258075,
+          "60": 8.269794721407631
+        },
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 92.18,
+          "h": 92.87,
+          "l": 91.855,
+          "c": 92.3,
+          "v": 23074942.342356
+        },
+        "bad": 0
+      }
+    },
+    "minute_cutoff": "2026-11-27T14:35:00.000Z",
+    "quote": {
+      "last": {
+        "price": 172.8,
+        "ts": 1795790277,
+        "halted": false,
+        "is_close": false
+      },
+      "top-status": {
+        "status": "REALTIME"
+      },
+      "bid-ask": {
+        "bid": 172.75,
+        "bid_size": 1,
+        "ask": 172.9,
+        "ask_size": 106
+      },
+      "last_timestamp": "2026-11-27T14:37:57.000Z",
+      "last_age_seconds": 94.132,
+      "bid_ask_timestamp": null
+    },
+    "calendar": {
+      "status": "OPEN",
+      "close_utc": "2026-11-27T18:00:00.000Z",
+      "source": "https://www.nyse.com/trade/hours-calendars"
+    },
+    "sources": [
+      "IBKR",
+      "Massive Custom Bars split-adjusted",
+      "TradingView OHLCV BATS:PG resolved NYSE:PG"
+    ],
+    "gaps": [
+      "IBKR PG/QQQ daily Internal error -32603",
+      "IBKR SPY/XLP historical OHLC anomalies replaced with Massive",
+      "Massive minute fallback missing 2026-11-27",
+      "TradingView/IBKR 09:30 ET bar close 172.48 vs172.53",
+      "Quote bid/ask timestamps unavailable",
+      "Corporate action adjustment equivalence across all feeds unverified"
+    ]
+  },
+  "computed_levels": {
+    "entry": null,
+    "stop": null,
+    "tp1": null,
+    "rr": null,
+    "pdh": 174.56,
+    "pdl": 172.54,
+    "short_threshold": 172.53
+  },
+  "checks": {
+    "established_short_trend": "FAIL",
+    "daily_setup": "TREND_EXTENSION_UP",
+    "retest_gate": "UNKNOWN",
+    "recovery": "WAIT",
+    "trigger": "WAIT_PROVIDER_CONFLICT",
+    "ema_short": "FAIL",
+    "market_sector": "COUNTEREVIDENCE_TO_SHORT",
+    "quote_freshness": "UNKNOWN_BID_ASK_TIMESTAMP"
+  },
+  "evidence": [
+    "PDL close below on TradingView",
+    "PG short-term opening weakness"
+  ],
+  "counterevidence": [
+    "Upward dated HL sequence",
+    "Price above all daily EMA50/100/200",
+    "Strong relative returns versus SPY and XLP",
+    "Quote recovered above PDL"
+  ],
+  "waiting_conditions": [
+    "Fresh event with new completed candle and structural evidence",
+    "Healthy short Swing retest",
+    "All required short EMA, quote, stop and target gates verified"
+  ],
+  "invalidation_conditions": [
+    "PDL recapture weakens immediate breakdown",
+    "No retrospective approval or same-event reapproval"
+  ],
+  "proposed_parent_text": "**[PG｜宝洁](https://github.com/cpnn443-droid/bot-history/pull/6)** · 🟥 📉 SHORT｜做空\n🔴 **REJECT｜不进**\n⚖️ **Risk/Reward：** N/A（做空资格不成立）\n💡 **不进原因：** PG 仍高于日线 EMA50/100/200，当前上涨结构不支持本次做空。",
+  "proposed_detail_text": "**PG｜SHORT · REJECT**\n\n**趋势与日线背景**\n截至11/25，60/40/20日涨幅为18.48% / 19.24% / 9.46%。10/28低157.40 → 11/06低162.13 → 11/19低166.888抬升，11/17高173.59后11/25再到174.56。过去5–15日表现为回撤后恢复并延伸，尚未建立空头LH/LL。Daily Context 为上涨后的 TREND EXTENSION，今天跳空下探本身不足以证明反转。\n\n**按顺序核验**\n• Established Trend（SHORT）FAIL，上涨背景下的逆势信号。\n• Retest Gate（SHORT）UNKNOWN，昨日未确认健康空头Swing回测，今日只有首根已完成5分钟K线。开盘下探及反弹不能替代Swing回测。\n• Recovery Evidence（SHORT）WAIT，未见有序反弹失败后的持续下行恢复证据。\n• PDH/PDL 为11/25的174.56 / 172.54，做空严格阈值为低于172.53。TradingView常规时段09:30–09:35 ET收172.48，满足该价格条件；IBKR相同K线收172.53，处在阈值边界，跨源确认存在差异，Trigger 综合 WAIT。\n• EMA方向 FAIL。已完成日线EMA50/100/200为160.88 / 155.63 / 152.85，信号172.48及当前报价均在它们上方。EMA8/21为170.70 / 167.32，仅辅助观察。\n\n**市场、板块及相对强弱**\n同一11/25截止，SPY的5/10/20日为−1.85/−5.67/−7.20%，QQQ为−3.88/−8.18/−12.63%，XLP为+1.23/+0.93/+6.29%。PG相对XLP为+0.50/+2.39/+3.17个百分点，相对SPY为+3.58/+8.99/+16.66个百分点。科技大盘弱势不能自动推导必需消费股做空。今天首根完成K线SPY收723.15、QQQ收640.75，相对11/25收盘分别约+0.90%、+1.08%；XLP收92.28约−0.02%，PG收172.53约−0.40%，显示开盘短线弱于板块，但不能抵消中期结构及EMA失败。\n\n**价格、风险与目标**\n原始警报172.48。IBKR显示 bid 172.75 / ask 172.90，last 172.80，REALTIME，last时间 2026-11-27T14:37:57.000Z，记录时约94.1秒。bid相对警报+0.27（+0.157%），且重新高于PDL172.54。bid/ask本身没有独立时间戳，不能当作已满足报价新鲜度的可执行入场。\nEntry / Stop / TP1 / RR 均 N/A。本次不形成有效做空方案。11/19低166.888只是历史结构参考，未获批为交易目标。当前未完成K线及跨源高低点差异不能用于锁定止损或计算RR。\n\n**数据来源与限制**\nPG映射为NYSE上市普通股、USD；BATS来源同一股票。日线主源IBKR的PG/QQQ请求失败，SPY/XLP出现历史OHLC异常，已使用Massive split-adjusted日线各500根补核，均截至11/25，范围一致性检查通过。IBKR常规5分钟各236根覆盖11/23–25与今日开盘，当前仅采用截止14:35 UTC的完整K线。TradingView同一完成K线收172.48、低171.56、高172.67；IBKR收172.53、低171.66、高172.65。Massive分钟备用尚未返回11/27数据。TradingView实时/延迟状态未确认。正在形成的14:35–14:40 UTC K线已排除。现处常规时段，今日11/27提前于13:00 ET（18:00 UTC）收盘。\n\n**等待、反证与失效**\n不进的主要依据是空头趋势/EMA方向失败及回测未确认。反证是今日首根确有PDL下破和短线相对弱势，值得后续研究，但尚不支持入场。仅在新的已完成K线及新的结构证据、健康Swing回测、方向合格、独立新鲜报价和有效风险目标同时出现时，随新事件重新验证。重新站回PDL已削弱本次即时下破延续，11/19低166.888是上涨HL观察点，失守后也需重新研究。定性置信度较高，仅针对本次做空不合格判断。\n\n本次未建立有效方案，仓位管理规则不适用。仅供研究判断，不自动下单。\n[原始PR](https://github.com/cpnn443-droid/bot-history/pull/6) · [锁定决策](https://github.com/cpnn443-droid/bot-history/blob/alerts/evt-8ff5047cd393259870d525f9bc284b5a004724945f321384e8b924b268f41372/verifications/BATS~PG/2026-11-27/evt-8ff5047cd393259870d525f9bc284b5a004724945f321384e8b924b268f41372/decision.json)"
+}
