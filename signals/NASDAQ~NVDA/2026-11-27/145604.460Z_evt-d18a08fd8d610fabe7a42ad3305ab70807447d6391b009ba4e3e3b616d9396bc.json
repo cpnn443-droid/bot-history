@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.1.0",
+  "event_id": "evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc",
+  "source_event_id": "E2E-LATENCY-20261127",
+  "ticker": "NASDAQ:NVDA",
+  "direction": "SHORT",
+  "price": 180,
+  "timestamp": "2026-11-27T14:56:04.460Z",
+  "strategy": "SWING_RETEST",
+  "timeframe": "5",
+  "test": true,
+  "mode": "simulation",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T14:56:09.196Z",
+  "signal_age_seconds_at_receipt": 4.736,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/NASDAQ~NVDA/2026-11-27/145604.460Z_evt-d18a08fd8d610fabe7a42ad3305ab70807447d6391b009ba4e3e3b616d9396bc.json"
+}
