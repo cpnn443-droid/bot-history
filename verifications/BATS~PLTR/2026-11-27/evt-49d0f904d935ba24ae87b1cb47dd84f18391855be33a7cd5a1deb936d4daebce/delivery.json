@@ -1,0 +1,12 @@
+{
+  "event_id": "evt-49d0f904d935ba24ae87b1cb47dd84f18391855be33a7cd5a1deb936d4daebce",
+  "pr_number": 25,
+  "status": "PARENT_ONLY",
+  "parent_status": "DELIVERED",
+  "parent_message_id": "1795792057.970999",
+  "parent_link": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795792057970999",
+  "parent_acknowledged_at": "2026-11-27T15:07:52.314Z",
+  "details_status": "PENDING",
+  "reason": "A newer user instruction prohibits additional source-app messages/replies; no detail sent after that instruction.",
+  "detail_link": null
+}
