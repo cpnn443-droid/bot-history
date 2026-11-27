@@ -1,7 +1,7 @@
 const OWNER = "cpnn443-droid";
 const REPO = "bot-history";
 const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
-const VERSION = "2.0.0";
+const VERSION = "2.1.0";
 const MAX_BYTES = 16384;
 const encoder = new TextEncoder();
 
@@ -171,13 +171,15 @@ async function processSignal(input, env) {
   };
 }
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     if (request.method === "GET") return json({
       status: "READY", service: "TradingView GitHub Bridge", version: VERSION,
-      execution_allowed: false
+      transport: "durable_queue", execution_allowed: false
     });
     if (request.method !== "POST") return json({error: "METHOD_NOT_ALLOWED"}, 405);
-    if (!env.GITHUB_TOKEN || !env.WEBHOOK_SECRET) return json({error: "CONFIGURATION_ERROR"}, 500);
+    if (!env.GITHUB_TOKEN || !env.WEBHOOK_SECRET || !env.SIGNAL_QUEUE || !env.FAILED_SIGNALS) {
+      return json({error: "CONFIGURATION_ERROR"}, 500);
+    }
     const length = request.headers.get("content-length");
     if (length && Number(length) > MAX_BYTES) return json({error: "PAYLOAD_TOO_LARGE"}, 413);
     let payload;
@@ -203,18 +205,48 @@ export default {
     try { signal = await normalize(payload, new Date().toISOString()); }
     catch (error) { return json({error: error.code || "INVALID_ALERT_FIELDS"}, 400); }
     try {
-      const operation = processSignal(signal, env);
-      // Keep finishing a request if the webhook sender disconnects. No early success acknowledgement.
-      ctx?.waitUntil(operation.catch(() => {}));
-      const result = await operation;
-      return json(result, result.status === "CREATED" ? 201 : 200);
-    } catch (error) {
-      console.error("SIGNAL_PROCESSING_FAILED", {event_id: signal.event_id, code: error.code || "UNKNOWN"});
-      const conflict = error.code === "EVENT_RECORD_CONFLICT";
-      return json({
-        error: conflict ? error.code : "GITHUB_PROCESSING_FAILED",
-        event_id: signal.event_id, retryable: !conflict, execution_allowed: false
-      }, conflict ? 409 : 503);
+      // send() resolves only after durable storage. GitHub is deliberately outside this request.
+      await env.SIGNAL_QUEUE.send(signal, {contentType: "json"});
+      console.log("SIGNAL_ACCEPTED", {event_id: signal.event_id, test: signal.test});
+      return json({status: "ACCEPTED", event_id: signal.event_id, test: signal.test,
+        execution_allowed: false, signal_path: signal.signal_path}, 202);
+    } catch {
+      console.error("SIGNAL_ENQUEUE_FAILED", {event_id: signal.event_id});
+      return json({error: "SIGNAL_ENQUEUE_FAILED", event_id: signal.event_id,
+        retryable: true, execution_allowed: false}, 503);
+    }
+  },
+  async queue(batch, env) {
+    for (const message of batch.messages) {
+      let signal;
+      try {
+        const input = message.body;
+        if (input?.schema_version !== 2 || !Number.isFinite(Date.parse(input.received_at))) {
+          throw new BridgeError(400, "INVALID_QUEUED_SIGNAL");
+        }
+        signal = await normalize(input, new Date(input.received_at).toISOString());
+        // Recompute identity and safety flags rather than trusting a queue message's assertions.
+        for (const key of ["event_id", "signal_path", "test", "mode", "execution_allowed"]) {
+          if (signal[key] !== input[key]) throw new BridgeError(400, "INVALID_QUEUED_SIGNAL");
+        }
+        signal.source_event_id = input.source_event_id || null;
+        await processSignal(signal, env);
+        message.ack();
+      } catch (error) {
+        const code = error.code || "UNKNOWN";
+        console.error("SIGNAL_CONSUMER_FAILED", {event_id: signal?.event_id || null,
+          code, attempt: message.attempts});
+        if (code === "EVENT_RECORD_CONFLICT" || error.status === 400) {
+          try {
+            // Preserve terminal failures without triggering another PR or channel message.
+            await env.FAILED_SIGNALS.send({kind: "SIGNAL_QUARANTINED", code,
+              failed_at: new Date().toISOString(), signal: signal || null}, {contentType: "json"});
+            message.ack();
+          } catch { message.retry({delaySeconds: 60}); }
+        } else {
+          message.retry({delaySeconds: Math.min(300, 15 * 2 ** Math.min(5, Math.max(0, message.attempts - 1)))});
+        }
+      }
     }
   }
 };
