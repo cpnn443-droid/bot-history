@@ -1,0 +1,15 @@
+{
+  "event_id": "evt-42025ed1f7ced71d3ffa610db7c35e4ca63dc253812a620297d81147548aea10",
+  "pr_number": 35,
+  "status": "BLOCKED_AUTO_REVIEW",
+  "parent_status": "NOT_SENT",
+  "details_status": "NOT_SENT",
+  "parent_link": null,
+  "detail_link": null,
+  "recorded_at": "2026-11-27T15:17:04.661Z",
+  "decision_commit": "68fc16ac675b69782b46074a8f2a2080e4ef9bd8",
+  "failing_step": "Slack parent send",
+  "error": "This action was rejected due to unacceptable risk.",
+  "reason": "This would send an external Slack notification despite the latest explicit instruction that this batch is ChatGPT-only and must not send source-app messages.",
+  "retry": false
+}
