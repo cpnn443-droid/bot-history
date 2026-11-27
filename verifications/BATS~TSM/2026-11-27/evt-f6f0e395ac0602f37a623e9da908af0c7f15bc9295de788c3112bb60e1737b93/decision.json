@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "event_id": "evt-f6f0e395ac0602f37a623e9da908af0c7f15bc9295de788c3112bb60e1737b93",
+  "repository": "cpnn443-droid/bot-history",
+  "pr_number": 13,
+  "pr_url": "https://github.com/cpnn443-droid/bot-history/pull/13",
+  "immutable_source_head_sha": "25895f97e2cce98b4df88f599d68a88a67e5621e",
+  "delivery_id": "70c10228-ea70-11f1-9a6a-3fdb6e45026d",
+  "simulated": false,
+  "decision": "REJECT",
+  "reason_codes": [
+    "INVALID_LONG_EMA_DIRECTION",
+    "ESTABLISHED_LONG_TREND_FAIL",
+    "RETEST_UNCONFIRMED",
+    "GAP_RECONFIRMATION_MISSING"
+  ],
+  "checked_at": "2026-11-27T14:43:34.332Z",
+  "signal_timestamp": "2026-11-27T14:40:00.000Z",
+  "receipt_timestamp": "2026-11-27T14:40:01.142Z",
+  "pr_timestamp": "2026-11-27T14:40:06Z",
+  "latency_seconds": {
+    "receipt": 1.142,
+    "signal_to_decision": 214.332,
+    "pr_to_decision": 208.332
+  },
+  "identity_validation": {
+    "canonical_id_match": true,
+    "branch_match": true,
+    "signal_path_match": true,
+    "marker_match": true,
+    "schema_version": 2,
+    "exactly_one_new_signal": true,
+    "positive_finite_price": true,
+    "execution_allowed": false
+  },
+  "instrument": {
+    "input": "BATS:TSM",
+    "resolved": "NYSE:TSM",
+    "contract_id": 6223250,
+    "asset_class": "US_LISTED_ADR",
+    "currency": "USD"
+  },
+  "market_data": {
+    "daily": {
+      "TSM": {
+        "n": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          355.6603827013916,
+          378.05848393950214,
+          401.4079541158297,
+          408.6452956167503,
+          391.8730172182844
+        ],
+        "ret": [
+          -5.592631404776361,
+          -17.179146002177337,
+          -22.1087119746991,
+          -24.956706635393154,
+          -17.30917874396136
+        ],
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 329.125,
+          "c": 342.34,
+          "h": 343.165,
+          "l": 321.1,
+          "v": 22861110.38317
+        },
+        "bad": 0
+      },
+      "SMH": {
+        "n": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          443.45191954111704,
+          476.1120749587018,
+          515.9691557120166,
+          533.1866788253046,
+          510.469540879101
+        ],
+        "ret": [
+          -8.068938503721125,
+          -16.667981694808265,
+          -25.580002466221575,
+          -30.630541871921192,
+          -22.515681743149564
+        ],
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 402.67,
+          "c": 422.46,
+          "h": 422.97,
+          "l": 393.88,
+          "v": 14039500.01671
+        },
+        "bad": 0
+      },
+      "SPY": {
+        "n": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          722.4537198220232,
+          737.3645940548362,
+          749.9633509074831,
+          750.2466434043705,
+          733.8227081488151
+        ],
+        "ret": [
+          -1.8488085456039416,
+          -5.673786867769559,
+          -7.200476492600105,
+          -6.022579756893897,
+          -5.917719026490575
+        ],
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 703.2,
+          "c": 716.7,
+          "h": 718.43,
+          "l": 695.45,
+          "v": 73112796.301531
+        },
+        "bad": 0
+      },
+      "QQQ": {
+        "n": 500,
+        "cutoff": "2026-11-25",
+        "ema": [
+          645.4823581067549,
+          666.8434731677515,
+          690.383808920128,
+          697.3734777249641,
+          681.4929969379377
+        ],
+        "ret": [
+          -3.8786371700201716,
+          -8.176656334192767,
+          -12.63488650928185,
+          -14.30714951944524,
+          -10.416313379684594
+        ],
+        "last": {
+          "time": "2026-11-25T05:00:00.000Z",
+          "o": 617.1,
+          "c": 633.93,
+          "h": 634.89,
+          "l": 607.74,
+          "v": 81996734.464435
+        },
+        "bad": 0
+      }
+    },
+    "minute_completed_cutoff": "2026-11-27T14:40:00.000Z",
+    "quote": {
+      "last": {
+        "price": 347.33,
+        "ts": 1795790554,
+        "halted": false,
+        "is_close": false
+      },
+      "top-status": {
+        "status": "REALTIME"
+      },
+      "bid-ask": {
+        "bid": 347.24,
+        "bid_size": 40,
+        "ask": 347.52,
+        "ask_size": 40
+      },
+      "last_timestamp": "2026-11-27T14:42:34.000Z",
+      "last_age_seconds": 60.332,
+      "bid_ask_timestamp": null
+    },
+    "sources": [
+      "IBKR",
+      "Massive Custom Bars split-adjusted",
+      "TradingView OHLCV"
+    ],
+    "calendar": {
+      "status": "OPEN",
+      "close_utc": "2026-11-27T18:00:00Z",
+      "source": "https://www.nyse.com/trade/hours-calendars"
+    },
+    "gaps": [
+      "IBKR daily OHLC anomalies TSM2 SMH5 SPY9 QQQ5; replaced by Massive",
+      "IBKR SPY/SMH five-minute Internal error -32603",
+      "Massive SPY/SMH intraday fallback missing 2026-11-27; TradingView supplied today",
+      "TradingView delay status unknown",
+      "Bid/ask timestamp absent",
+      "Primary PDH343.17 vs Massive343.165",
+      "Cross-feed corporate-action/adjustment equivalence not fully established"
+    ]
+  },
+  "computed_levels": {
+    "entry": null,
+    "stop": null,
+    "tp1": null,
+    "rr": null,
+    "pdh_primary": 343.17,
+    "pdh_massive": 343.165,
+    "pdl": 321.1,
+    "completed_bar_running_low_reference": 347.2
+  },
+  "checks": {
+    "established_long_trend": "FAIL",
+    "daily_setup_context": "DETERIORATION_CHOP",
+    "retest_gate": "UNKNOWN",
+    "recovery": "WAIT",
+    "price_trigger": "PASS",
+    "entry_timing": "WAIT_GAP_RECONFIRMATION",
+    "ema_long": "FAIL",
+    "market_sector": "WEAK_MEDIUM_TERM_OPENING_BOUNCE",
+    "quote_freshness": "UNKNOWN_BID_ASK_TIMESTAMP"
+  },
+  "evidence": [
+    "14:40 UTC completed 5-minute close347.64 above prior high",
+    "Opening intraday outperformance"
+  ],
+  "counterevidence": [
+    "Declining daily LH/LL sequence",
+    "Below EMA50/100/200",
+    "Gap followed by two declining completed closes",
+    "No verified healthy long Swing retest"
+  ],
+  "waiting_conditions": [
+    "New event and completed bar with new structural evidence",
+    "Established long trend and healthy Swing retest",
+    "Verified gap reconfirmation, real-time quote, entry-day extremes and valid TP1"
+  ],
+  "invalidation_conditions": [
+    "PDH343.17 loss weakens gap breakout",
+    "318.48 loss invalidates this rebound"
+  ],
+  "proposed_parent_text": "**[TSM｜台积电ADR](https://github.com/cpnn443-droid/bot-history/pull/13)** · 🟩 📈 LONG｜做多\n🔴 **REJECT｜不进**\n⚖️ **Risk/Reward：** N/A（多头资格不成立）\n💡 **不进原因：** 价格仍低于日线 EMA50/100/200，开盘跳空后的回落尚未形成健康多头回测。",
+  "proposed_detail_text": "**TSM｜LONG · REJECT**\n\n**趋势 → 日线背景**\n截至11/25，60/40/20日分别−17.31% / −24.96% / −22.11%。10/28高440.88 → 11/11高416.80 → 11/23高386.89持续降低；11/20低318.48后反弹，11/23–25高点386.89、357.20、343.17与低点361.66、339.73、321.10再次下移。最近5–15日是下降趋势中的反弹失败，Daily Context 为 DETERIORATION/CHOP，尚无已建立多头趋势。\n\n**Retest Gate → 恢复 → Trigger → EMA**\n• Established Trend（LONG）FAIL。今日跳空上涨尚未修复中期LH/LL。\n• Retest Gate UNKNOWN / WAIT，未确认昨日或今日健康多头Swing回测。开盘回落本身不能升级为PASS。\n• Recovery WAIT。今日09:30–09:35 ET收348.70，09:35–09:40收347.64；首两根高点354.17→350.00，低点348.29→347.20，收盘走低，未见回落后可信恢复。\n• PDH/PDL为11/25的约343.17 / 321.10。Massive原始高343.165，IBKR高343.17，存在半美分/舍入差异；信号347.64高于两种PDH+0.01口径。IBKR已完成09:35–09:40 K线也收347.64，价格触发条件确认。\n• Timing WAIT。开盘352.68已经越过PDH，当前属于跳空之后的价外信号，没有锁定PDH附近旧成交，也没有充分的新回测和重新确认。\n• EMA50/100/200方向 FAIL，已完成日线为401.41 / 408.65 / 391.87，警报价及当前报价均在三者下方。EMA8/21为355.66 / 378.06，仅辅助观察。当前开盘价格也无法使临时长期EMA降至价格下方。\n\n**大盘、半导体、相对强弱**\n同一11/25截止，SPY的5/10/20日为−1.85/−5.67/−7.20%，QQQ为−3.88/−8.18/−12.63%，SMH为−8.07/−16.67/−25.58%。TSM相对SMH为+2.48/−0.51/+3.47个百分点，相对SPY为−3.74/−11.51/−14.91个百分点，缺乏持续独立强势。\n同一14:40 UTC完成K线，TSM347.64约较前收+1.55%，SPY721.73约+0.70%，QQQ638.76约+0.76%，SMH424.93约+0.58%；TSM开盘短线相对强于基准，但四者均从首根收盘回落。短线相对强势是反证，尚不能抵消长期EMA失败和缺少健康回测。\n\n**价格、风险与目标**\n原始警报347.64。IBKR快照 bid 347.24 / ask 347.52，last 347.33，REALTIME。last时间 2026-11-27T14:42:34.000Z，记录时约60.3秒；bid/ask无独立时间戳，报价新鲜度门槛未完整核实。ask相对警报-0.12（-0.035%）。小幅价格回落没有解决结构问题。\nEntry / Stop / TP1 / RR 均 N/A。本次未建立有效多头方案。347.20是截至14:40完成K线已知的日内低点，但当前未完成K线仍可扩展低点，不能据此锁定现时止损。386.89为已确认上方LH供给参考，未获批为本次TP1。没有用远端目标或窄止损制造RR。\n\n**数据与时段**\nTSM映射为NYSE上市台积电ADR、USD，原始BATS来源对应同一美国ADR。IBKR日线各500根含今日临时日线，分析已剔除今日未完成日线。因四条日线序列存在历史OHLC范围异常，已使用Massive split-adjusted日线各500根补核，截止11/25且范围检查通过。\nIBKR TSM/QQQ常规5分钟各237根，覆盖11/23–25及今日开盘；分析只用截至14:40 UTC的完整K线。SPY/SMH分钟主源读取失败，Massive备用仅返回至11/25，当前两根完整K线用TradingView补核。TradingView实时/延迟状态未确认，跨源复权及公司行动一致性仍有限制，无法据此批准入场。14:40–14:45 UTC正在形成的K线全部排除。今日11/27正常开盘、13:00 ET（18:00 UTC）提前收盘，当前常规时段开放。\n\n**等待与失效**\n需新的完成K线和新事件，证明多头趋势恢复、昨日或今日真实健康Swing回测、恢复及跳空后重新确认，并满足全部长期EMA、独立新鲜可执行报价、日内极值止损、前方有效TP1和风险门槛后才重验。若回落失守PDH343.17，会进一步削弱这次跳空突破；11/20低318.48失守会破坏本轮反弹。一次REJECT仅针对本事件，不否定以后新结构。定性置信度较高，针对当前多头资格失败；未来方向不作保证。\n\n本次没有有效研究入场方案，持仓管理不适用。仅供研究判断，不自动下单。\n[原始PR](https://github.com/cpnn443-droid/bot-history/pull/13) · [锁定决策](https://github.com/cpnn443-droid/bot-history/blob/alerts/evt-f6f0e395ac0602f37a623e9da908af0c7f15bc9295de788c3112bb60e1737b93/verifications/BATS~TSM/2026-11-27/evt-f6f0e395ac0602f37a623e9da908af0c7f15bc9295de788c3112bb60e1737b93/decision.json)"
+}
