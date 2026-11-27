@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.1.0",
+  "event_id": "evt-5c17780cc5f6d13faecc4cf6bfe6d0a739efe393472af06a2ebf24d015674ab2",
+  "source_event_id": null,
+  "ticker": "BATS:PLTR",
+  "direction": "LONG",
+  "price": 169.56,
+  "timestamp": "2026-11-27T15:30:00.000Z",
+  "strategy": "V5.5",
+  "timeframe": "5",
+  "test": false,
+  "mode": "live",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T15:30:20.367Z",
+  "signal_age_seconds_at_receipt": 20.367,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BATS~PLTR/2026-11-27/153000.000Z_evt-5c17780cc5f6d13faecc4cf6bfe6d0a739efe393472af06a2ebf24d015674ab2.json"
+}
