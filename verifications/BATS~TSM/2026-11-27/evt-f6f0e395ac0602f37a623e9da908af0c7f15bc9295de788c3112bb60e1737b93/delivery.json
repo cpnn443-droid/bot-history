@@ -1,9 +1,12 @@
 {
   "event_id": "evt-f6f0e395ac0602f37a623e9da908af0c7f15bc9295de788c3112bb60e1737b93",
-  "status": "PARENT_ONLY",
+  "status": "DELIVERED",
   "parent_status": "DELIVERED",
   "parent_message_id": "1795790627.288289",
   "parent_link": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795790627288289",
   "parent_acknowledged_at": "2026-11-27T14:43:53.390Z",
-  "details_status": "PENDING"
+  "details_status": "DELIVERED",
+  "detail_message_id": "1795790639.471149",
+  "detail_link": "https://bitter-org.slack.com/archives/C0CMAC3B5L2/p1795790639471149?thread_ts=1795790627.288289&cid=C0CMAC3B5L2",
+  "detail_acknowledged_at": "2026-11-27T14:44:06.960Z"
 }
