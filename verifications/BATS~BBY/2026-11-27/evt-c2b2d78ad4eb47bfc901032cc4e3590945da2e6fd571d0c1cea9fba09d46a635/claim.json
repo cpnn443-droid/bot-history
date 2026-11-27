@@ -1,0 +1,11 @@
+{
+  "event_id": "evt-c2b2d78ad4eb47bfc901032cc4e3590945da2e6fd571d0c1cea9fba09d46a635",
+  "pr_number": 48,
+  "pr_url": "https://github.com/cpnn443-droid/bot-history/pull/48",
+  "event_url": "https://github.com/cpnn443-droid/bot-history/blob/bdded370a7a88225ec272f95f1f74fed2e1f6128/signals/BATS~BBY/2026-11-27/152500.000Z_evt-c2b2d78ad4eb47bfc901032cc4e3590945da2e6fd571d0c1cea9fba09d46a635.json",
+  "source_sha": "bdded370a7a88225ec272f95f1f74fed2e1f6128",
+  "discovery_cutoff": "bdded370a7a88225ec272f95f1f74fed2e1f6128",
+  "discovery_method": "Legacy original signal read, event SHA absent from payload",
+  "claimed_at": "2026-11-27T15:28:15.839Z",
+  "correlation_id": "pr48-fba09d46a635"
+}
