@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "3.0.0",
+  "event_id": "evt-5179c605608a9f108ed5ee1eb1b8b1e5e877123269306c3914aabd2aca3147eb",
+  "source_event_id": "E2E-SHARED-SYNC-20261127",
+  "ticker": "NYSE:AMD",
+  "direction": "SHORT",
+  "price": 180,
+  "timestamp": "2026-11-27T15:19:43.663Z",
+  "strategy": "SWING_RETEST",
+  "timeframe": "5",
+  "test": true,
+  "mode": "simulation",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T15:19:43.663Z",
+  "signal_age_seconds_at_receipt": 0,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/NYSE~AMD/2026-11-27/151943.663Z_evt-5179c605608a9f108ed5ee1eb1b8b1e5e877123269306c3914aabd2aca3147eb.json"
+}

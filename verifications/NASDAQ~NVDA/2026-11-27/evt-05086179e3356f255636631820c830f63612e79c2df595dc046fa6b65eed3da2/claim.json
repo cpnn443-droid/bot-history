@@ -1,0 +1,13 @@
+{
+  "event_id": "evt-05086179e3356f255636631820c830f63612e79c2df595dc046fa6b65eed3da2",
+  "pr_number": 39,
+  "pr_url": "https://github.com/cpnn443-droid/bot-history/pull/39",
+  "event_url": "https://github.com/cpnn443-droid/bot-history/blob/02f53e9a487ff94aac937f411c7edb376689d718/signals/NASDAQ~NVDA/2026-11-27/151855.045Z_evt-05086179e3356f255636631820c830f63612e79c2df595dc046fa6b65eed3da2.json",
+  "signal_source_sha": "02f53e9a487ff94aac937f411c7edb376689d718",
+  "discovery_cutoff": "02f53e9a487ff94aac937f411c7edb376689d718",
+  "discovery_method": "Bounded complete recursive tree scan at captured current head; payload omitted immutable event SHA",
+  "tree_truncated": false,
+  "candidate_count": 1,
+  "claimed_at": "2026-11-27T15:21:00.008Z",
+  "correlation_id": "f937fd50-ea75-11f1-8d6b-03b8733f1fa3"
+}
