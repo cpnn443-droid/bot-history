@@ -1,0 +1,11 @@
+{
+  "event_id": "evt-ec184805cb68c6989dce30222e0e2ad69368176d91bc6c89117b9d52afe8452f",
+  "pr_number": 36,
+  "status": "SUPPRESSED_TASK_CONFIRMATION",
+  "reason": "Current batch requires ChatGPT-only confirmation; no source-app message/reply.",
+  "recorded_at": "2026-11-27T15:19:49.891Z",
+  "send_attempts": 0,
+  "parent_status": "NOT_SENT",
+  "details_status": "NOT_SENT",
+  "decision_commit": "40a427bd65246ce2bc22a95993f74c54ca98dba9"
+}
