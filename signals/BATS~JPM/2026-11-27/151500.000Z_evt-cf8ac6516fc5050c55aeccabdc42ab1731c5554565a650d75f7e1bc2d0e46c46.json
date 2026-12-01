@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "bridge_version": "2.1.0",
+  "event_id": "evt-cf8ac6516fc5050c55aeccabdc42ab1731c5554565a650d75f7e1bc2d0e46c46",
+  "source_event_id": null,
+  "ticker": "BATS:JPM",
+  "direction": "LONG",
+  "price": 322.35,
+  "timestamp": "2026-11-27T15:15:00.000Z",
+  "strategy": "V5.5",
+  "timeframe": "5",
+  "test": false,
+  "mode": "live",
+  "execution_allowed": false,
+  "received_at": "2026-11-27T15:15:16.264Z",
+  "signal_age_seconds_at_receipt": 16.264,
+  "timing_flag": "WITHIN_TRANSPORT_WINDOW",
+  "signal_path": "signals/BATS~JPM/2026-11-27/151500.000Z_evt-cf8ac6516fc5050c55aeccabdc42ab1731c5554565a650d75f7e1bc2d0e46c46.json"
+}
